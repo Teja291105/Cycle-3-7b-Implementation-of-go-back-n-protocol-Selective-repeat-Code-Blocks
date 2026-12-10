@@ -63,6 +63,8 @@ void main() {
 
 🖥️ Sample Output
 <img width="1236" height="1108" alt="code block 2" src="https://github.com/user-attachments/assets/49621d52-6eda-4d7e-85e0-49a6ad75a1d6" />
+OUTPUT:
+<img width="444" height="557" alt="image" src="https://github.com/user-attachments/assets/a3a9514d-1824-4191-ae81-04de33894480" />
 
 ✅ Result
 
